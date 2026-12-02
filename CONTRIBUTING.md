@@ -1,4 +1,4 @@
-# Contributing to nff747 GitHub Profile
+# Contributing to n1khy GitHub Profile
 
 Contributions, suggestions, and aesthetic enhancements to the profile layout, contribution graph visualizers, or automation scripts are welcome!
 

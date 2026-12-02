@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Dynamic Real-Time Contribution Heatmap Vector Generator for nff747
+Dynamic Real-Time Contribution Heatmap Vector Generator for n1khy
 Queries the live GitHub GraphQL API for the exact contribution calendar
 and renders a pixel-perfect, dark cyberpunk neon crimson SVG.
 """
@@ -10,7 +10,7 @@ import json
 import sys
 from datetime import datetime
 
-USERNAME = "nff747"
+USERNAME = "n1khy"
 
 query = f'''
 query {{
