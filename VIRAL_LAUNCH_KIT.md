@@ -1,6 +1,6 @@
-# 🚀 Master Viral Open Source Distribution Playbook // nff747
+# 🚀 Master Viral Open Source Distribution Playbook // n1khy
 
-This document is your tactical execution guide to distribute your 10 deep-tech repositories, hit **#1 on Hacker News**, trend on **GitHub Trending**, and maximize organic traffic and stars while cementing the **"Powered by nff747"** branding.
+This document is your tactical execution guide to distribute your 10 deep-tech repositories, hit **#1 on Hacker News**, trend on **GitHub Trending**, and maximize organic traffic and stars while cementing the **"Powered by n1khy"** branding.
 
 ---
 
@@ -19,7 +19,7 @@ Never launch all repositories at once. Launch in 4 staged waves to maintain mome
 
 ## 🎯 Lead Horse #1: `auto-rig-web`
 - **Hook**: Zero-click humanoid 3D rigging in a Web Worker (No Blender, No Mixamo, No server).
-- **Kit Location**: [`auto-rig-web/LAUNCH.md`](https://github.com/nff747/auto-rig-web/blob/main/LAUNCH.md)
+- **Kit Location**: [`auto-rig-web/LAUNCH.md`](https://github.com/n1khy/auto-rig-web/blob/main/LAUNCH.md)
 - **Hacker News Title**: `Show HN: Auto-Rig Web – Zero-click 3D humanoid rigging in a Web Worker`
 - **Key Visual**: Screen recording dropping `.glb` model into browser viewport with instant bone snap.
 
@@ -27,7 +27,7 @@ Never launch all repositories at once. Launch in 4 staged waves to maintain mome
 
 ## 🎯 Lead Horse #2: `aerocache`
 - **Hook**: Redis-compatible in-memory cache in Java reaching 13,000,000 ops/sec with 0.10µs P99 latency and 0 GC pauses via `sun.misc.Unsafe`.
-- **Kit Location**: [`aerocache/LAUNCH.md`](https://github.com/nff747/aerocache/blob/main/LAUNCH.md)
+- **Kit Location**: [`aerocache/LAUNCH.md`](https://github.com/n1khy/aerocache/blob/main/LAUNCH.md)
 - **Hacker News Title**: `Show HN: AeroCache – 13M ops/sec Redis-compatible cache in Java (Zero GC pauses)`
 - **Key Visual**: ASCII / SVG chart showing latency comparison vs standard Redis and Java HashMap under GC stress.
 
@@ -35,21 +35,21 @@ Never launch all repositories at once. Launch in 4 staged waves to maintain mome
 
 ## 🎯 Lead Horse #3: `splat-bvh-core`
 - **Hook**: Karras 2012 GPU LBVH tree builder in WebGPU WGSL with Bitonic sorting for 10M 3D Gaussian Splats.
-- **Kit Location**: [`splat-bvh-core/LAUNCH.md`](https://github.com/nff747/splat-bvh-core/blob/main/LAUNCH.md)
+- **Kit Location**: [`splat-bvh-core/LAUNCH.md`](https://github.com/n1khy/splat-bvh-core/blob/main/LAUNCH.md)
 - **Hacker News Title**: `Show HN: Splat-BVH – Karras 2012 GPU LBVH builder in pure WGSL for 3D Gaussians`
 
 ---
 
 ## 🎯 Lead Horse #4: `helix-lsm`
 - **Hook**: Distributed lock-free LSM-tree database engine in Rust with multi-level streaming compaction and consistent hashing.
-- **Kit Location**: [`helix-lsm/LAUNCH.md`](https://github.com/nff747/helix-lsm/blob/main/LAUNCH.md)
+- **Kit Location**: [`helix-lsm/LAUNCH.md`](https://github.com/n1khy/helix-lsm/blob/main/LAUNCH.md)
 - **Hacker News Title**: `Show HN: HelixLSM – Lock-free distributed LSM-tree database engine in Rust`
 
 ---
 
 ## 🎯 Lead Horse #5: `swarm-refactor`
 - **Hook**: Actor-model multi-agent orchestrator for closed-loop code self-healing with AST security gates and POSIX resource limits.
-- **Kit Location**: [`swarm-refactor/LAUNCH.md`](https://github.com/nff747/swarm-refactor/blob/main/LAUNCH.md)
+- **Kit Location**: [`swarm-refactor/LAUNCH.md`](https://github.com/n1khy/swarm-refactor/blob/main/LAUNCH.md)
 - **Hacker News Title**: `Show HN: SwarmRefactor – Actor Model multi-agent framework for iterative code self-healing`
 
 ---

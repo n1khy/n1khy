@@ -31,48 +31,48 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/hyper-splat-engine">
+<a href="https://github.com/n1khy/hyper-splat-engine">
   <img width="100%" src="./assets/cards/hyper-splat-engine.svg" alt="hyper-splat-engine"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/helix-lsm">
+<a href="https://github.com/n1khy/helix-lsm">
   <img width="100%" src="./assets/cards/helix-lsm.svg" alt="helix-lsm"/>
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/splat-bvh-core">
+<a href="https://github.com/n1khy/splat-bvh-core">
   <img width="100%" src="./assets/cards/splat-bvh-core.svg" alt="splat-bvh-core"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/webgpu-vram-pager">
+<a href="https://github.com/n1khy/webgpu-vram-pager">
   <img width="100%" src="./assets/cards/webgpu-vram-pager.svg" alt="webgpu-vram-pager"/>
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/neural-texture-engine">
+<a href="https://github.com/n1khy/neural-texture-engine">
   <img width="100%" src="./assets/cards/neural-texture-engine.svg" alt="neural-texture-engine"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/auto-rig-web">
+<a href="https://github.com/n1khy/auto-rig-web">
   <img width="100%" src="./assets/cards/auto-rig-web.svg" alt="auto-rig-web"/>
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/agent-readiness-skill">
+<a href="https://github.com/n1khy/agent-readiness-skill">
   <img width="100%" src="./assets/cards/agent-readiness-skill.svg" alt="agent-readiness-skill"/>
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/nff747/edge-context-router">
+<a href="https://github.com/n1khy/edge-context-router">
   <img width="100%" src="./assets/cards/edge-context-router.svg" alt="edge-context-router"/>
 </a>
 </td>
@@ -118,7 +118,7 @@
   <img width="100%" src="./assets/cards/github-stats.svg" alt="GitHub Stats"/>
 </td>
 <td align="center" width="50%">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=nff747&theme=radical&hide_border=true&background=05080D&stroke=FF005530&ring=FF0055&fire=FF0055&currStreakLabel=FF0055&sideLabels=c9d1d9&dates=5c6370&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak Stats"/>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=n1khy&theme=radical&hide_border=true&background=05080D&stroke=FF005530&ring=FF0055&fire=FF0055&currStreakLabel=FF0055&sideLabels=c9d1d9&dates=5c6370&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak Stats"/>
 </td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=nff747&style=for-the-badge&color=FF0055&label=SIGNAL+INTERCEPTS" alt="Visitor Counter"/>
+<img src="https://komarev.com/ghpvc/?username=n1khy&style=for-the-badge&color=FF0055&label=SIGNAL+INTERCEPTS" alt="Visitor Counter"/>
 
 <br><br>
 
