@@ -142,18 +142,6 @@
 
 <br><br>
 
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
-<!-- FOOTER // EPILOGUE                                            -->
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
-
-<img src="./assets/signal_lost.svg" width="85%" alt="Signal Lost"/>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=n1khy&style=for-the-badge&color=FF0055&label=SIGNAL+INTERCEPTS" alt="Visitor Counter"/>
-
-<br><br>
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0055,50:0D1117,100:05080D&height=80&section=footer" alt="Waving Footer"/>
