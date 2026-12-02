@@ -4,7 +4,7 @@
 <!-- HERO BANNER // THE ARRIVAL                                    -->
 <!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
 
-<img src="./assets/header.svg" width="100%" alt="Cyberpunk Glitch Header"/>
+<img src="./assets/header.svg?v=2" width="100%" alt="Cyberpunk Glitch Header"/>
 
 <br><br>
 
