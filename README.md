@@ -138,7 +138,7 @@
 
 <br><br>
 
-<img src="./assets/contribution_map.svg?v=8749_1798054240" width="95%" alt="Live Real-time Contribution Graph"/>
+<img src="./assets/contribution_map.svg?v=8752_1798054794" width="95%" alt="Live Real-time Contribution Graph"/>
 
 <br><br>
 
